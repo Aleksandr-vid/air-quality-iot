@@ -1,0 +1,6 @@
+{
+  "co2File": "gpio/co2.txt",
+  "fanFile": "gpio/fan.txt",
+  "co2Threshold": 800,
+  "logFile": "logs/alerts.log"
+}
